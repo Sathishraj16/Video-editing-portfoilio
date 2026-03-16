@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Editing Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-nav" aria-label="Main Navigation">
+    <div class="brand">SATHISH RAJ</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="reference-site">
+    <section id="home" class="scene reveal" style="--bg:url('images/1.png');"></section>
+    <section id="about" class="scene reveal" style="--bg:url('images/2.png');"></section>
+    <section class="scene reveal" style="--bg:url('images/3.png');"></section>
+    <section class="scene reveal" style="--bg:url('images/4.png');"></section>
+
+    <section id="works" class="scene scene-works reveal" style="--bg:url('images/5.png');">
+      <div class="works-videos" aria-label="My Works Videos">
+        <article class="video-slot reveal">
+          <video class="work-video" src="videos/ab1b305ea0fd3b8f5674be2fa2b9c516_0_40000000.mp4" muted loop playsinline preload="metadata"></video>
+          <button class="video-control" type="button" aria-label="Pause first video"></button>
+          <input class="video-scrubber" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek first video" />
+        </article>
+        <article class="video-slot reveal">
+          <video class="work-video" src="videos/day 19 vertical ratio.mp4" muted loop playsinline preload="metadata"></video>
+          <button class="video-control" type="button" aria-label="Pause second video"></button>
+          <input class="video-scrubber" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek second video" />
+        </article>
+        <article class="video-slot reveal">
+          <video class="work-video" src="videos/spiderman vertical ratio.mp4" muted loop playsinline preload="metadata"></video>
+          <button class="video-control" type="button" aria-label="Pause third video"></button>
+          <input class="video-scrubber" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek third video" />
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-strip reveal">
+      <h2>Need a custom cut for your next project?</h2>
+      <div class="social-links" aria-label="Social media links">
+        <a class="social-link" href="https://www.instagram.com/sathishraj_16?igsh=MW9yd20ybmUzY2ZydA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect x="3" y="3" width="18" height="18" rx="5" ry="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1.2"></circle>
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a class="social-link" href="mailto:sathishrajs1607@gmail.com" aria-label="Send email to Sathish Raj">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect x="3" y="5" width="18" height="14" rx="2" ry="2"></rect>
+            <path d="M4 7l8 6 8-6"></path>
+          </svg>
+          <span>Email</span>
+        </a>
+        <a class="social-link" href="https://linkedin.com/in/sathish-raj-160407s" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <rect x="7" y="10" width="2.4" height="7"></rect>
+            <circle cx="8.2" cy="7.4" r="1.2"></circle>
+            <path d="M12 10h2.3v1.2c.5-.9 1.4-1.5 2.8-1.5 2.2 0 3.4 1.4 3.4 4v3.3h-2.5v-2.9c0-1.3-.5-2.1-1.6-2.1-1.1 0-1.8.8-1.8 2.1v2.9H12z"></path>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
